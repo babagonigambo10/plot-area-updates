@@ -1,0 +1,11 @@
+{
+  "id": "com.siditech.plotarea",
+  "name": "Plot Area",
+  "versionCode": 7,
+  "versionName": "build 7",
+  "apk": "https://raw.githubusercontent.com/babagonigambo10/plot-area-updates/main/plot-area.apk",
+  "sha256": "d8e977ee63a6b8015d1b80c71a3f83bc8f9ab927376639f6263119dab3fdba08",
+  "size": 4393375,
+  "updated": "2026-12-19 17:36 UTC",
+  "notes": "New measuring tools and fixes."
+}
