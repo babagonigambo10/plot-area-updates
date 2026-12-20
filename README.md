@@ -2,6 +2,8 @@
 
 Measuring app for land, distances, rooms and houses. Estimates only: phone GPS is not survey-grade.
 
+Built by SIDI TECH.
+
 **Latest: build 7** (2026-12-19 17:36 UTC)
 
 [Download the APK](https://raw.githubusercontent.com/babagonigambo10/plot-area-updates/main/plot-area.apk)
