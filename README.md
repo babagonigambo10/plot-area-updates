@@ -2,7 +2,7 @@
 
 Measuring app for land, distances, rooms and houses. Estimates only: phone GPS is not survey-grade.
 
-Built by SIDI TECH.
+Built by SIDI TECH. Founder: SIDI JR, ND Agricultural and Bio-Environmental Engineering, Ramat Polytechnic, Maiduguri (2024). Contact: babsonsidi@gmail.com
 
 **Latest: build 7** (2026-12-19 17:36 UTC)
 
