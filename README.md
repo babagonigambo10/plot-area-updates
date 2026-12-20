@@ -1,6 +1,6 @@
 # Plot Area
 
-Measuring app for land, distances, rooms and houses. Check only: official plot points go in the Farm + Farmer app.
+Measuring app for land, distances, rooms and houses. Estimates only: phone GPS is not survey-grade.
 
 **Latest: build 7** (2026-12-19 17:36 UTC)
 
